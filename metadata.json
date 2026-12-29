@@ -1,0 +1,8 @@
+{
+  "name": "Remix Aura Artisanal Coffee Roastery \u0026 Cafe",
+  "description": "Artisanal coffee roastery \u0026 cafe featuring handcrafted espresso, single-origin roasts, interactive sensory gallery, and seamless checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
